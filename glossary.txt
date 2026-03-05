@@ -1,4 +1,6 @@
-# KUBERNETES / CONTAINER ORCHESTRATION
+KUBERNETES
+CONTAINER ORCHESTRATION
+k8s
 Pod
 Deployment
 ReplicaSet
@@ -12,8 +14,10 @@ IngressController
 NetworkPolicy
 ConfigMap
 Secret
-PersistentVolume (PV)
-PersistentVolumeClaim (PVC)
+PersistentVolume
+PV
+PersistentVolumeClaim
+PVC
 StorageClass
 Namespace
 Node
@@ -25,18 +29,22 @@ kube-apiserver
 kube-scheduler
 kube-controller-manager
 etcd
-HPA (Horizontal Pod Autoscaler)
-VPA (Vertical Pod Autoscaler)
+HPA
+Horizontal Pod Autoscaler
+VPA
+Vertical Pod Autoscaler
 Cluster Autoscaler
 ServiceAccount
-RBAC (Role-Based Access Control)
+RBAC
+Role-Based Access Control
 ClusterRole
 ClusterRoleBinding
 Role
 RoleBinding
 LimitRange
 ResourceQuota
-PodDisruptionBudget (PDB)
+PodDisruptionBudget
+PDB
 Taints & Tolerations
 Node Affinity
 Pod Affinity
@@ -82,10 +90,14 @@ K0s
 MicroK8s
 Kind
 Minikube
-EKS (Elastic Kubernetes Service)
-GKE (Google Kubernetes Engine)
-AKS (Azure Kubernetes Service)
-OKE (Oracle Kubernetes Engine)
+EKS
+Elastic Kubernetes Service
+GKE
+Google Kubernetes Engine
+AKS
+Azure Kubernetes Service
+OKE
+Oracle Kubernetes Engine
 OpenShift
 Rancher
 Lens
@@ -93,7 +105,8 @@ k9s
 Argo CD
 Flux CD
 Knative
-KEDA (Kubernetes Event-Driven Autoscaling)
+KEDA
+Kubernetes Event-Driven Autoscaling
 Velero
 Longhorn
 Rook-Ceph
@@ -124,9 +137,12 @@ Kaniko
 Container Registry
 Harbor
 Nexus Repository
-ECR (Elastic Container Registry)
-GCR (Google Container Registry)
-ACR (Azure Container Registry)
+ECR
+Elastic Container Registry
+GCR
+Google Container Registry
+ACR
+Azure Container Registry
 Distroless Image
 Base Image
 Alpine Linux
@@ -135,72 +151,101 @@ Trivy
 Grype
 Snyk
 Cosign
-SBOM (Software Bill of Materials)
-
-# CLOUD COMPUTING
-AWS (Amazon Web Services)
-GCP (Google Cloud Platform)
-Azure (Microsoft Azure)
-Oracle Cloud (OCI)
+SBOM
+Software Bill of Materials
+CLOUD COMPUTING
+AWS
+Amazon Web Services
+GCP
+Google Cloud Platform
+Azure
+Microsoft Azure
+Oracle Cloud
+OCI
 IBM Cloud
 Alibaba Cloud
 Multi-Cloud
 Hybrid Cloud
 Private Cloud
 Public Cloud
-IaaS (Infrastructure as a Service)
-PaaS (Platform as a Service)
-SaaS (Software as a Service)
-FaaS (Function as a Service)
+IaaS
+Infrastructure as a Service
+PaaS
+Platform as a Service
+SaaS
+Software as a Service
+FaaS
+Function as a Service
 Serverless
-Lambda (AWS)
-Cloud Functions (GCP)
+Lambda
+AWS
+Cloud Functions
+GCP
 Azure Functions
-EC2 (Elastic Compute Cloud)
-S3 (Simple Storage Service)
-RDS (Relational Database Service)
+EC2
+Elastic Compute Cloud
+S3
+Simple Storage Service
+RDS
+Relational Database Service
 DynamoDB
 ElastiCache
-VPC (Virtual Private Cloud)
+VPC
+Virtual Private Cloud
 Subnet
 Security Group
 NACL
 Route 53
 CloudFront
 API Gateway
-IAM (Identity and Access Management)
-STS (Security Token Service)
-KMS (Key Management Service)
+IAM
+Identity and Access Management
+STS
+Security Token Service
+KMS
+Key Management Service
 Secrets Manager
 Parameter Store
 CloudWatch
 CloudTrail
 Config
 GuardDuty
-WAF (Web Application Firewall)
+WAF
+Web Application Firewall
 Auto Scaling Group
-ALB (Application Load Balancer)
-NLB (Network Load Balancer)
-CLB (Classic Load Balancer)
+ALB
+Application Load Balancer
+NLB
+Network Load Balancer
+CLB
+Classic Load Balancer
 Target Group
-ECS (Elastic Container Service)
+ECS
+Elastic Container Service
 Fargate
 Spot Instance
 Reserved Instance
 Savings Plan
 On-Demand Instance
-Availability Zone (AZ)
+Availability Zone
+AZ
 Region
 Edge Location
-SQS (Simple Queue Service)
-SNS (Simple Notification Service)
+SQS
+Simple Queue Service
+SNS
+Simple Notification Service
 EventBridge
 Step Functions
 Kinesis
-MSK (Managed Kafka)
-Cloud Armor (GCP)
-Cloud Run (GCP)
-Cloud Build (GCP)
+MSK
+Managed Kafka
+Cloud Armor
+GCP
+Cloud Run
+GCP
+Cloud Build
+GCP
 GKE Autopilot
 Compute Engine
 Cloud SQL
@@ -215,9 +260,11 @@ FinOps
 Cloud Cost Optimization
 Reserved Capacity
 Cloud Landing Zone
-Cloud Center of Excellence (CCoE)
+Cloud Center of Excellence
+CCoE
 
-# IAC (INFRASTRUCTURE AS CODE)
+IAC
+INFRASTRUCTURE AS CODE
 Terraform
 Terraform Module
 Terraform State
@@ -228,12 +275,15 @@ Terraform Destroy
 Terraform Workspace
 Terraform Cloud
 Terraform Enterprise
-HCL (HashiCorp Configuration Language)
+HCL
+HashiCorp Configuration Language
 Terragrunt
 Pulumi
-AWS CDK (Cloud Development Kit)
+AWS CDK
+Cloud Development Kit
 AWS CloudFormation
-AWS SAM (Serverless Application Model)
+AWS SAM
+Serverless Application Model
 Azure Bicep
 Azure ARM Templates
 Azure Blueprints
@@ -260,10 +310,13 @@ Drift Detection
 Immutable Infrastructure
 GitOps
 
-# CI/CD
-CI (Continuous Integration)
-CD (Continuous Delivery)
-CD (Continuous Deployment)
+CI/CD
+CI
+Continuous Integration
+CD
+Continuous Delivery
+CD
+Continuous Deployment
 Pipeline
 Stage
 Job
@@ -304,9 +357,12 @@ Rollback
 Rollout
 Progressive Delivery
 Shift-Left Testing
-DAST (Dynamic Application Security Testing)
-SAST (Static Application Security Testing)
-SCA (Software Composition Analysis)
+DAST
+Dynamic Application Security Testing
+SAST
+Static Application Security Testing
+SCA
+Software Composition Analysis
 Nexus Repository
 JFrog Artifactory
 GitHub Packages
@@ -316,21 +372,25 @@ Poll SCM
 GitFlow
 GitHub Flow
 Trunk-Based Development
-Pull Request (PR)
-Merge Request (MR)
+Pull Request
+PR
+Merge Request
+MR
 Code Review
 SonarQube
 Code Coverage
 Unit Test
 Integration Test
-E2E Test (End-to-End)
+E2E Test
+End-to-End
 Smoke Test
 Regression Test
 Gate Quality
 Policy as Code
-OPA (Open Policy Agent)
+OPA
+Open Policy Agent
 
-# OBSERVABILIDADE
+OBSERVABILIDADE
 Observability
 Observabilidade
 Métricas
@@ -379,22 +439,31 @@ Checkmk
 VictoriaMetrics
 Thanos
 Cortex
-SLO (Service Level Objective)
-SLA (Service Level Agreement)
-SLI (Service Level Indicator)
+SLO
+Service Level Objective
+SLA
+Service Level Agreement
+SLI
+Service Level Indicator
 Error Budget
 Burn Rate
-MTTD (Mean Time to Detect)
-MTTR (Mean Time to Recover)
-MTTF (Mean Time to Failure)
-MTBF (Mean Time Between Failures)
+MTTD
+Mean Time to Detect
+MTTR
+Mean Time to Recover
+MTTF
+Mean Time to Failure
+MTBF
+Mean Time Between Failures
 Alerting
 On-Call
 PagerDuty
 OpsGenie
 VictorOps
-APM (Application Performance Monitoring)
-RUM (Real User Monitoring)
+APM
+Application Performance Monitoring
+RUM
+Real User Monitoring
 Synthetic Monitoring
 Uptime Monitoring
 Log Aggregation
@@ -403,10 +472,14 @@ Log Retention
 Cardinality
 Label
 Tag
-Counter (metric type)
-Gauge (metric type)
-Histogram (metric type)
-Summary (metric type)
+Counter
+metric type
+Gauge
+metric type
+Histogram
+metric type
+Summary
+metric type
 Span
 Trace ID
 Baggage
@@ -415,21 +488,29 @@ eBPF
 Pixie
 Cilium Hubble
 
-# SEGURANÇA / DEVSECOPS
+SEGURANÇA
 DevSecOps
 Shift-Left Security
 Zero Trust
-RBAC (Role-Based Access Control)
-ABAC (Attribute-Based Access Control)
-IAM (Identity and Access Management)
-SSO (Single Sign-On)
-MFA (Multi-Factor Authentication)
+RBAC
+Role-Based Access Control
+ABAC
+Attribute-Based Access Control
+IAM
+Identity and Access Management
+SSO
+Single Sign-On
+MFA
+Multi-Factor Authentication
 OIDC
 OAuth 2.0
 SAML
-PKI (Public Key Infrastructure)
-mTLS (Mutual TLS)
-TLS/SSL
+PKI
+Public Key Infrastructure
+mTLS
+Mutual TLS
+TLS
+SSL
 Certificate Management
 cert-manager
 Let's Encrypt
@@ -445,7 +526,8 @@ Trivy
 Grype
 Clair
 Snyk
-CVE (Common Vulnerabilities and Exposures)
+CVE
+Common Vulnerabilities and Exposures
 CVSS Score
 Pen Testing
 Threat Modeling
@@ -459,13 +541,18 @@ HIPAA
 LGPD
 Network Segmentation
 Firewall
-WAF (Web Application Firewall)
+WAF
+Web Application Firewall
 DDoS Protection
-CSPM (Cloud Security Posture Management)
-CWPP (Cloud Workload Protection Platform)
-SIEM (Security Information and Event Management)
+CSPM
+Cloud Security Posture Management
+CWPP
+Cloud Workload Protection Platform
+SIEM
+Security Information and Event Management
 Falco
-OPA (Open Policy Agent)
+OPA
+Open Policy Agent
 Gatekeeper
 Kyverno
 kube-bench
@@ -478,8 +565,10 @@ Rekor
 Audit Log
 Compliance as Code
 
-# REDES / NETWORKING
-DNS (Domain Name System)
+REDES
+NETWORKING
+DNS
+Domain Name System
 DHCP
 IPv4
 IPv6
@@ -487,10 +576,12 @@ CIDR
 Subnet
 VPC
 VPN
-Direct Connect (AWS)
-ExpressRoute (Azure)
-NAT (Network Address Translation)
-BGP (Border Gateway Protocol)
+AWS Direct Connect
+Azure ExpressRoute
+NAT
+Network Address Translation
+BGP
+Border Gateway Protocol
 Load Balancer
 Reverse Proxy
 Forward Proxy
@@ -546,9 +637,11 @@ Flannel
 Cilium
 Weave Net
 Network Policy
-ZTNA (Zero Trust Network Access)
+ZTNA
+Zero Trust Network Access
 
-# BANCOS DE DADOS / DATA
+DATABASE
+DATA
 PostgreSQL
 MySQL
 MariaDB
@@ -578,11 +671,13 @@ Replication
 Sharding
 Partitioning
 Clustering
-Primary / Replica
+Primary
+Replica
 Read Replica
 Failover
 Backup
-PITR (Point-in-Time Recovery)
+PITR
+Point-in-Time Recovery
 Snapshot
 Connection Pool
 PgBouncer
@@ -599,14 +694,17 @@ Data Lake
 Data Warehouse
 ETL
 ELT
-DBaaS (Database as a Service)
+DBaaS
+Database as a Service
 
-# LINUX / SISTEMAS OPERACIONAIS
+LINUX
+Operational System
 Linux
 Ubuntu
 Debian
 CentOS
-RHEL (Red Hat Enterprise Linux)
+RHEL
+Red Hat Enterprise Linux
 Rocky Linux
 AlmaLinux
 Kernel
@@ -621,7 +719,8 @@ btrfs
 ZFS
 NFS
 CIFS
-LVM (Logical Volume Manager)
+LVM
+Logical Volume Manager
 RAID
 Block Storage
 SSH
@@ -678,7 +777,8 @@ VMware
 Hyper-V
 VirtualBox
 
-# GITOPS / SOURCE CONTROL
+GITOPS
+SOURCE CONTROL
 Git
 GitHub
 GitLab
@@ -692,8 +792,8 @@ Rebase
 Cherry-pick
 Tag
 Release
-Pull Request (PR)
-Merge Request (MR)
+Pull Request
+Merge Request
 Fork
 Clone
 GitFlow
@@ -706,7 +806,8 @@ Weave GitOps
 Git Hooks
 Pre-commit
 Conventional Commits
-Semantic Versioning (SemVer)
+Semantic Versioning
+SemVer
 Changelog
 Monorepo
 Polyrepo
@@ -718,17 +819,14 @@ Branch Protection
 GPG Signing
 Commit Signing
 
-# SRE (SITE RELIABILITY ENGINEERING)
-SRE (Site Reliability Engineering)
+SRE
+Site Reliability Engineering
 DevOps
 Toil
 Automation
 Reliability
 Resilience
 Availability
-SLO (Service Level Objective)
-SLA (Service Level Agreement)
-SLI (Service Level Indicator)
 Error Budget
 Burn Rate
 Incident Management
@@ -761,11 +859,16 @@ Artillery
 Scalability
 Horizontal Scaling
 Vertical Scaling
-Disaster Recovery (DR)
-RTO (Recovery Time Objective)
-RPO (Recovery Point Objective)
-BCP (Business Continuity Plan)
-High Availability (HA)
+Disaster Recovery
+DR
+RTO
+Recovery Time Objective
+RPO
+Recovery Point Objective
+BCP
+Business Continuity Plan
+High Availability
+HA
 Fault Tolerance
 Redundancy
 Active-Active
@@ -781,11 +884,13 @@ Health Check
 Readiness
 Liveness
 
-# ARQUITETURA / PADRÕES
+Architecture
+Patterns
 Microservices
 Monolith
 Modular Monolith
-SOA (Service-Oriented Architecture)
+SOA
+Service-Oriented Architecture
 Event-Driven Architecture
 CQRS
 Event Sourcing
@@ -793,30 +898,39 @@ REST
 GraphQL
 gRPC
 API Gateway
-BFF (Backend for Frontend)
+BFF
+Backend for Frontend
 Strangler Fig Pattern
-DDD (Domain-Driven Design)
+DDD
+Domain-Driven Design
 Bounded Context
 12-Factor App
 Cloud Native
-CNCF (Cloud Native Computing Foundation)
+CNCF
+Cloud Native Computing Foundation
 Serverless Architecture
-FaaS (Function as a Service)
+FaaS
+Function as a Service
 Container-Native
 Platform Engineering
-IDP (Internal Developer Platform)
-Developer Experience (DX)
+IDP
+Internal Developer Platform
+Developer Experience
+DX
 Service Catalog
-Backstage (Spotify)
+Backstage
+Spotify
 Cell-Based Architecture
 Multi-Tenant
 Single-Tenant
 Immutable Infrastructure
 Ephemeral Infrastructure
-IaC (Infrastructure as Code)
+IaC
+Infrastructure as Code
 Policy as Code
 Config as Code
-Everything as Code (EaC)
+Everything as Code
+EaC
 
 # AUTOMAÇÃO / SCRIPTING
 Ansible
